@@ -1,0 +1,7 @@
+Archive grid: 90 points, 30 each for 2, 4, 8 bins
+Upstream code vs D1 integrated probabilities: max absolute difference 1.110e-16
+Corrected code vs D1 probabilities and vacuum condition: 1.054e-81
+D2 (corrected), D4, D5 identities: 1.054e-81
+Upstream vacuum and nonvacuum probabilities: 1.110e-16
+Direct D1 quadrature vs corrected code, eight-bin certificate: 2.636e-82
+All checks PASS. Historical run configuration is not established.

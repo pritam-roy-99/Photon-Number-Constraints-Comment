@@ -40,4 +40,8 @@ Archive columns derive from the original authors' MIT-licensed repository, commi
 
 ## Final manuscript source
 
-[REVTeX submission source ZIP](manuscript/PRL_Submission_REVTeX_Source.zip) includes the final Comment, Supplemental Material, comparative figures, build instructions, and standalone verification scripts and outputs. The rigorous certificate remains distinct from the conditional historical archive comparison.
+[Latest REVTeX submission source ZIP](manuscript/PRL_Official_Audit_REVTeX_Source.zip) includes the final Comment, Supplemental Material, comparative figures, build instructions, and standalone verification scripts and outputs. The rigorous certificate remains distinct from the conditional historical archive comparison.
+
+## Published Appendix D cross-check
+
+Run `python audit_appendix_d.py original.zip corrected_bpsk_min_entropy.py` (NumPy, SciPy, mpmath). The pinned upstream probability functions agree with the integrated published wavefunction on all 90 archived grid points to 1.11e-16 absolute difference. The three printed errors (nonvacuum exponent, binary sign, repeated eight-bin threshold) are absent in the released probability code. Direct numerical quadrature at the certificate point agrees with the corrected probabilities. See `appendix_d_audit_output.txt`. Run `python verify_rational_certificate.py original.zip` separately for the solver-free exact rational interval certificate. The historical archive configuration remains conditional.
