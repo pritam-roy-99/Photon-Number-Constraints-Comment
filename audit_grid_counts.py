@@ -36,6 +36,9 @@ for d in (2,4,8):
     if d==8:
         x=[Q(r["mu"]) for r in rows if classify(r)=="above"]
         assert len(x)==13
+        unresolved=[r for r in rows if r["converged"]=="False"]
+        assert len(unresolved)==6 and all(classify(r)=="below" for r in unresolved)
+        print("All six nonconverged eight-bin rows are below the numerical lower endpoint.")
         print("above mu range:",float(min(x)),float(max(x)))
 if len(sys.argv)>3:
     repeated=load_results(sys.argv[3])
