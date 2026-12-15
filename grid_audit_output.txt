@@ -1,7 +1,0 @@
-All 90 archived parameter/value pairs match exactly.
-2 bins: {'within': 30} converged: 28
-4 bins: {'below': 1, 'within': 29} converged: 27
-8 bins: {'below': 13, 'above': 13, 'within': 4} converged: 24
-All six nonconverged eight-bin rows are below the numerical lower endpoint.
-above mu range: 0.101959096313912 0.365816409036861
-All 90 classifications reproduced on rerun; max endpoint change: 0.0
